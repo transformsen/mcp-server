@@ -1,0 +1,23 @@
+{
+  "name": "mcp-server-project",
+  "version": "1.0.0",
+  "description": "A TypeScript project demonstrating basic structure and functionality.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "watch": "tsc -w"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.11.4"
+  },
+  "devDependencies": {
+    "typescript": "^4.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/mcp-server-project.git"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}
