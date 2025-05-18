@@ -8,12 +8,12 @@ A simple Model Context Protocol (MCP) server built with TypeScript. You can test
 
 1. **Clone the repository**
    ```sh
-   git clone <repository-url>
+   git clone https://github.com/transformsen/mcp-server.git
    ```
 
 2. **Navigate to the project directory**
    ```sh
-   cd my-typescript-project
+   cd mcp-server
    ```
 
 3. **Install dependencies**
