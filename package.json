@@ -16,8 +16,8 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/mcp-server-project.git"
+    "url": "https://github.com/transformsen/mcp-server.git"
   },
-  "author": "Your Name",
+  "author": "Senthilkumar",
   "license": "MIT"
 }
