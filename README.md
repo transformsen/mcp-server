@@ -26,19 +26,48 @@ A simple Model Context Protocol (MCP) server built with TypeScript. You can test
    npm run build
    ```
 
+5. **Run the Books GraphQL MCP server**
+   ```sh
+   npm run dev:graphql
+   ```
+   This builds (if needed) and launches `dist/graphql-mcp.js`, which exposes tools for inspecting the Books GraphQL API.
+
 ---
 
 ## 🧪 Test with MCP Inspector
 
 1. **Start the server with MCP Inspector:**
    ```sh
-   npx @modelcontextprotocol/inspector node dist/index.js
+   npx @modelcontextprotocol/inspector node dist/graphql-mcp.js
    ```
 2. **Open MCP Inspector:**
    - Go to: [http://127.0.0.1:6274/](http://127.0.0.1:6274/)
 3. **Try it out:**
    - Click: `Connect` → `Tools` → `List Tools` → `Add`
-   - Enter two numbers and click `Run Tool`
+   - Run `introspectGraphQL`, `planQuery`, or `executeGraphQL` to explore Books data
+
+---
+
+## 📚 Set up the Books GraphQL API
+
+The MCP tools assume a Books GraphQL endpoint (default `http://localhost:8000/graphql`). Host it locally via the companion repo:
+
+1. **Clone and enter the API project**
+   ```sh
+   git clone https://github.com/transformsen/books-graphql.git
+   cd books-graphql
+   ```
+2. **Install dependencies and start the API** (see the API README for details)
+   ```sh
+   npm install
+   npm run dev   # serves http://localhost:8000/graphql
+   ```
+3. **(Optional) Override the endpoint for the MCP server**
+   ```sh
+   GRAPHQL_ENDPOINT=http://localhost:8000/graphql npm run dev:graphql
+   ```
+
+Once the API is running, the MCP tools return live Books data.
 
 ---
 
@@ -54,11 +83,11 @@ A simple Model Context Protocol (MCP) server built with TypeScript. You can test
    - Go to `Tools`
    - Click `+ Add More Tools`
    - Select `+ Add MCP Server`
-   - Enter: `node <your_full_path_to>/dist/index.js`
+   - Enter: `node <your_full_path_to>/dist/graphql-mcp.js`
    - Your tool status will appear in the output panel
 
 3. **Try it out:**
-   - In Copilot Chat, enter: `Add 2 and 5`
-   - You’ll see your tool run by GitHub Copilot!
+   - Ask Copilot: `Show me the Books GraphQL schema`
+   - Use follow-up prompts with `planQuery` or `executeGraphQL` for specific book data
 
 Enjoy building with MCP and GitHub Copilot On VS Code! 🚀

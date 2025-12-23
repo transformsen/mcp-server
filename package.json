@@ -6,13 +6,22 @@
   "scripts": {
     "build": "tsc",
     "start": "node dist/index.js",
-    "watch": "tsc -w"
+    "start:graphql": "node dist/graphql-mcp.js",
+    "watch": "tsc -w",
+    "dev:graphql": "npm run build && npm run start:graphql"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.11.4"
+    "@modelcontextprotocol/sdk": "^1.11.4",
+    "@types/node": "^18.11.18",
+    "graphql": "^16.8.1",
+    "graphql-request": "^7.4.0",
+    "graphql-tag": "^2.12.6",
+    "node-fetch": "^2.6.9",
+    "zod": "^3.22.4"
   },
   "devDependencies": {
-    "typescript": "^4.0.0"
+    "@types/node-fetch": "^2.6.4",
+    "typescript": "^5.0.0"
   },
   "repository": {
     "type": "git",
